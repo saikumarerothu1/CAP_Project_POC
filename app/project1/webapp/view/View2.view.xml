@@ -8,7 +8,25 @@
         <content>
             <Table
                 id="invoiceHeaderTable"
-                items="{/InvoiceHeader}">
+                items="{/InvoiceHeader}"
+                growing="true"
+                growingScrollToLoad="true">
+                <headerToolbar>
+                    <OverflowToolbar id="toolbarInvoiceHeader">
+                        <Title id="titleInvoiceCount" text="Invoices" level="H2"/>
+                        <ToolbarSpacer id="toolbarSpacer"/>
+                        <SearchField 
+                            id="searchFieldInvoice" 
+                            width="300px"
+                            search=".onSearch"
+                            placeholder="Search invoices..."/>
+                        <Button 
+                            id="btnSort" 
+                            icon="sap-icon://sort" 
+                            press=".onSortPress"
+                            tooltip="Sort"/>
+                    </OverflowToolbar>
+                </headerToolbar>
                 <columns>
                     <Column id="colInvoiceNo">
                         <Text id="txtHeaderInvoiceNo" text="Invoice No"/>
