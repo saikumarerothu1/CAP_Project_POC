@@ -1,0 +1,157 @@
+<mvc:View controllerName="project1.controller.View1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:l="sap.ui.layout">
+
+    <Page id="pageInvoice" title="">
+        <headerContent>
+            <Button 
+                id="btnPrintInvoice" 
+                text="Print Invoice" 
+                icon="sap-icon://print" 
+                press=".onPrintInvoice"/>
+        </headerContent>
+        <content>
+
+            <VBox id="vboxInvoiceContainer" class="invoiceBox">
+
+                <!-- Rest of your existing content remains the same -->
+                
+                <!-- ===== LOGO + COMPANY ===== -->
+                <HBox id="hboxLogoAndAddress" justifyContent="SpaceBetween">
+                    <Image id="imgCompanyLogo" src="images/Pro.png"  width="200px" />
+
+                    <VBox id="vboxCompanyAddress">
+                        <Text id="txtCompanyAddress1" text="Company Address line 1" />
+                        <Text id="txtCompanyAddress2" text="Company Address line 2" />
+                        <Text id="txtCompanyTel" text="Tel" />
+                        <Text id="txtCompanyEmail" text="eMail" />
+                    </VBox>
+                </HBox>
+
+                <!-- ===== TITLE ===== -->
+                <Text id="txtInvoiceTitle" text="TAX INVOICE" class="titleText" />
+
+                <!-- ===== BILL / SHIP / INVOICE (ALIGNED GRID LAYOUT) ===== -->
+                <l:Grid id="gridBillShipInvoice"
+                        defaultSpan="L4 M6 S12"
+                        hSpacing="2"
+                        vSpacing="1"
+                        class="sapUiSmallMarginTop">
+
+                    <!-- BILL TO -->
+                    <VBox id="vboxBillTo">
+                        <Text id="lblBillTo" class="labelText" text="Bill To" />
+                        <Text id="billToValue" text="{BillTo}" />
+                        <Text id="billPhoneValue" text="Phone: {Phone}" />
+                        <Text id="billEmailValue" text="Email: {Email}" />
+                        <Text id="billGSTINValue" text="GSTIN: {GSTIN}" />
+                        <Text id="billPANValue" text="PAN: {PAN}" />
+                    </VBox>
+
+                    <!-- SHIP TO -->
+                    <VBox id="vboxShipTo">
+                        <Text id="lblShipTo" class="labelText" text="Ship To" />
+                        <Text id="shipToValue" text="{ShipTo}" />
+                    </VBox>
+
+                    <!-- INVOICE INFO -->
+                    <VBox id="vboxInvoiceInfo">
+
+                        <HBox id="hboxDate">
+                            <Text id="lblDate" class="labelText" width="150px" text="Date" />
+                            <Text id="valDate" text="{InvoiceDate}"/>
+                        </HBox>
+
+                        <HBox id="hboxInvoiceNo">
+                            <Text id="lblInvoiceNo" class="labelText" width="150px" text="Invoice No" />
+                            <Text id="valInvoiceNo" text="{InvoiceNo}" />
+                        </HBox>
+
+                        <HBox id="hboxCustomerId">
+                            <Text id="lblCustomerID" class="labelText" width="150px" text="Customer ID" />
+                            <Text id="valCustomerID" text="{CustomerID}" />
+                        </HBox>
+
+                        <HBox id="hboxType">
+                            <Text id="lblType" class="labelText" width="150px" text="Type" />
+                            <Text id="valType" text="{Type}" />
+                        </HBox>
+
+                    </VBox>
+
+                </l:Grid>
+
+                <!-- ===== TABLE ===== -->
+                <Table id="tblInvoiceItems" items="{Items}" inset="false">
+
+                    <columns>
+                        <Column id="colMaterialNo">
+                            <Text id="lblColMaterialNo" text="Material No." />
+                        </Column>
+
+                        <Column id="colQuantity">
+                            <Text id="lblColQuantity" text="Quantity" />
+                        </Column>
+
+                        <Column id="colUnitPrice">
+                            <Text id="lblColUnitPrice" text="Unit Price" />
+                        </Column>
+
+                        <Column id="colDiscount">
+                            <Text id="lblColDiscount" text="Discount" />
+                        </Column>
+
+                        <Column id="colTax">
+                            <Text id="lblColTax" text="Tax" />
+                        </Column>
+
+                        <Column id="colAmount">
+                            <Text id="lblColAmount" text="Amount" />
+                        </Column>
+                    </columns>
+
+                    <items>
+                        <ColumnListItem id="rowInvoiceItem">
+                            <cells>
+                                <Text id="txtItemMaterialNo" text="{MaterialNo}" />
+                                <Text id="txtItemQty" text="{Quantity}" />
+                                <Text id="txtItemUnitPrice" text="{UnitPrice}" />
+                                <Text id="txtItemDiscount" text="{Discount}" />
+                                <Text id="txtItemTax" text="{Tax}" />
+                                <Text id="txtItemAmount" text="{Amount}" />
+                            </cells>
+                        </ColumnListItem>
+                    </items>
+
+                </Table>
+
+                <!-- ===== TOTAL SECTION ===== -->
+                <VBox id="vboxTotalsSection" class="totalsBox">
+
+                    <HBox id="hboxTotalDiscount" class="totalRow">
+                        <Text id="lblTotalDiscount" class="totalLabel" text="Total Discount Amount" />
+                        <Text id="valTotalDiscount" class="totalLine" text="" />
+                    </HBox>
+
+                    <HBox id="hboxTotalTax" class="totalRow">
+                        <Text id="lblTotalTax" class="totalLabel" text="Total Tax" />
+                        <Text id="valTotalTax" class="totalLine" text="" />
+                    </HBox>
+
+                    <HBox id="hboxGrossTotal" class="totalRow">
+                        <Text id="lblGrossTotal" class="totalLabel" text="Gross Total" />
+                        <Text id="valGrossTotal" class="totalLine" text="" />
+                    </HBox>
+
+                </VBox>
+
+                <!-- ===== FOOTER ===== -->
+                <Text id="txtInvoiceFooter" class="footerText"
+                    text="This is an automated invoice generated by the system and does not require a physical signature." />
+
+            </VBox>
+
+        </content>
+    </Page>
+</mvc:View>

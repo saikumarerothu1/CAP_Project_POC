@@ -1,0 +1,55 @@
+<mvc:View
+    controllerName="project1.controller.View2"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:core="sap.ui.core"
+    displayBlock="true">
+    <Page id="invoiceHeaderPage" title="Invoice Header List">
+        <content>
+            <Table
+                id="invoiceHeaderTable"
+                items="{/InvoiceHeader}">
+                <columns>
+                    <Column id="colInvoiceNo">
+                        <Text id="txtHeaderInvoiceNo" text="Invoice No"/>
+                    </Column>
+                    <Column id="colInvoiceDate">
+                        <Text id="txtHeaderInvoiceDate" text="Invoice Date"/>
+                    </Column>
+                    <Column id="colCustomerID">
+                        <Text id="txtHeaderCustomerID" text="Customer ID"/>
+                    </Column>
+                    <Column id="colBillTo">
+                        <Text id="txtHeaderBillTo" text="Bill To"/>
+                    </Column>
+                    <Column id="colShipTo">
+                        <Text id="txtHeaderShipTo" text="Ship To"/>
+                    </Column>
+                    <Column id="colType">
+                        <Text id="txtHeaderType" text="Type"/>
+                    </Column>
+                    <Column id="colPhone">
+                        <Text id="txtHeaderPhone" text="Phone"/>
+                    </Column>
+                    <Column id="colEmail">
+                        <Text id="txtHeaderEmail" text="Email"/>
+                    </Column>
+                </columns>
+                <items>
+                    <ColumnListItem id="invoiceListItem" type="Navigation" press=".onRowPress">
+                        <cells>
+                            <Text id="txtInvoiceNo" text="{InvoiceNo}"/>
+                            <Text id="txtInvoiceDate" text="{InvoiceDate}"/>
+                            <Text id="txtCustomerID" text="{CustomerID}"/>
+                            <Text id="txtBillTo" text="{BillTo}"/>
+                            <Text id="txtShipTo" text="{ShipTo}"/>
+                            <Text id="txtType" text="{Type}"/>
+                            <Text id="txtPhone" text="{Phone}"/>
+                            <Text id="txtEmail" text="{Email}"/>
+                        </cells>
+                    </ColumnListItem>
+                </items>
+            </Table>
+        </content>
+    </Page>
+</mvc:View>
