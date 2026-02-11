@@ -1,0 +1,180 @@
+/* =========================
+   GLOBAL CONTAINER
+   ========================= */
+.invoiceBox {
+    padding: 28px;
+    background: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.12);
+    font-family: "72", "Segoe UI", Arial, sans-serif;
+    color: #222;
+}
+
+.titleText {
+    font-size: 24px;
+    font-weight: 800;
+    text-align: center;
+    margin: 22px 0 12px 0;
+    letter-spacing: 1.2px;
+    color: #2c2c2c;
+    text-transform: uppercase;
+}
+
+.labelText {
+    font-weight: 650;
+    font-size: 14.5px;
+    margin-bottom: 4px;
+    color: #1f1f1f;
+}
+
+/* =========================
+   LOGO + ADDRESS SECTION
+   ========================= */
+#hboxLogoAndAddress {
+    padding: 12px 0 22px 0;
+    border-bottom: 2px solid #e2e2e2;
+    margin-bottom: 24px;
+}
+
+#imgCompanyLogo {
+    margin-right: 32px;
+    border-radius: 6px;
+}
+
+#vboxCompanyAddress Text {
+    color: #444;
+    font-size: 14px;
+    line-height: 1.4;
+}
+
+/* =========================
+   BILL / SHIP / INVOICE INFO
+   ========================= */
+#hboxBillShipInvoice {
+    margin-top: 20px;
+    display: flex;
+    justify-content: space-between;
+}
+
+#vboxBillTo, #vboxShipTo, #vboxInvoiceInfo {
+    width: 30%;
+}
+
+#vboxBillTo Text,
+#vboxShipTo Text,
+#vboxInvoiceInfo Text {
+    font-size: 14px;
+    margin-bottom: 5px;
+    color: #3d3d3d;
+}
+
+#vboxInvoiceInfo .labelText {
+    margin-top: 12px;
+}
+
+/* =========================
+   TABLE STYLING
+   ========================= */
+#tblInvoiceItems {
+    margin-top: 28px;
+    border: 1px solid #cfcfcf;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+/* Header Row */
+#tblInvoiceItems .sapMListTblHeaderCell {
+    background: #f1f1f1;
+    border-bottom: 1px solid #c7c7c7;
+}
+
+#tblInvoiceItems .sapMListTblHeaderCell .sapMText {
+    font-weight: 700;
+    font-size: 15px;
+    color: #222;
+}
+
+/* Body Rows */
+#tblInvoiceItems .sapMListTblCell {
+    padding: 12px !important;
+    border-bottom: 1px solid #e6e6e6;
+    border-right: 1px solid #f0f0f0;
+}
+
+#tblInvoiceItems .sapMListTblRow:last-child .sapMListTblCell {
+    border-bottom: none !important;
+}
+
+#tblInvoiceItems .sapMText {
+    font-size: 14.5px;
+    color: #222;
+}
+
+/* =========================
+   TOTALS SECTION
+   ========================= */
+.totalsBox {
+    margin-top: 35px;
+    padding: 18px;
+    background: #f9f9f9;
+    border-radius: 8px;
+    border: 1px solid #dcdcdc;
+}
+
+.totalRow {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px 0;
+    border-bottom: 1px dashed #bfbfbf;
+}
+
+.totalRow:last-child {
+    border-bottom: none;
+}
+
+.totalLabel {
+    font-size: 15px;
+    font-weight: 650;
+    color: #222;
+}
+
+.totalLine {
+    font-size: 15px;
+    font-weight: 700;
+    color: #000;
+}
+
+/* =========================
+   FOOTER
+   ========================= */
+.footerText {
+    margin-top: 38px;
+    font-size: 12.5px;
+    color: #5a5a5a;
+    text-align: center;
+    padding-top: 16px;
+    border-top: 1px solid #d2d2d2;
+}
+
+/* =========================
+   PRINT-OPTIMIZED
+   ========================= */
+@media print {
+    .invoiceBox {
+        box-shadow: none;
+        border: none;
+    }
+
+    #pageInvoice {
+        margin: 0;
+        padding: 0;
+    }
+
+    #tblInvoiceItems {
+        page-break-inside: auto;
+    }
+
+    .footerText {
+        font-size: 10px;
+    }
+}

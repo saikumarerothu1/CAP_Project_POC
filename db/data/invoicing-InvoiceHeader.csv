@@ -1,0 +1,12 @@
+InvoiceNo,InvoiceDate,CustomerID,BillTo,ShipTo,Type,Phone,Email,GSTIN,PAN
+INV001,2026-02-09,CUST001,"Company Name, Address 1","Company Name, Address 1","TAX","1234567890","test@mail.com","22AAAAA0000A1Z5","ABCDE1234F"
+INV002,2026-02-10,CUST002,"ABC Traders, Hyderabad","ABC Traders, Hyderabad","TAX","9876543210","abc@mail.com","36BBBBB1111B2Z6","BBBBC1234G"
+INV003,2026-02-11,CUST003,"Global Corp, Mumbai","Global Corp, Mumbai","TAX","9123456780","global@mail.com","27CCCCC2222C3Z7","CCCDD2345H"
+INV004,2026-02-12,CUST004,"Tech Solutions, Bangalore","Tech Solutions, Bangalore","TAX","9988776655","tech@mail.com","29DDDDD3333D4Z8","DDDDE3456J"
+INV005,2026-02-13,CUST005,"Prime Industries, Chennai","Prime Industries, Chennai","TAX","9090909090","prime@mail.com","33EEEEE4444E5Z9","EEEEF4567K"
+INV006,2026-02-14,CUST006,"Smart Retail, Pune","Smart Retail, Pune","TAX","7788996655","smart@mail.com","27FFFFF5555F6Z1","FFFFG5678L"
+INV007,2026-02-15,CUST007,"Delta Enterprises, Delhi","Delta Enterprises, Delhi","TAX","8899776655","delta@mail.com","07GGGGG6666G7Z2","GGGGH6789M"
+INV008,2026-02-16,CUST008,"Elite Services, Kolkata","Elite Services, Kolkata","TAX","9001122334","elite@mail.com","19HHHHH7777H8Z3","HHHHI7890N"
+INV009,2026-02-17,CUST009,"Future Labs, Ahmedabad","Future Labs, Ahmedabad","TAX","9011223344","future@mail.com","24IIIII8888I9Z4","IIIIJ8901P"
+INV010,2026-02-18,CUST010,"Royal Stores, Jaipur","Royal Stores, Jaipur","TAX","8112233445","royal@mail.com","08JJJJJ9999J1Z5","JJJJK9012Q"
+INV011,2026-02-19,CUST011,"Mega Mart, Lucknow","Mega Mart, Lucknow","TAX","7223344556","mega@mail.com","09KKKKK0000K2Z6","KKKKL0123R"
